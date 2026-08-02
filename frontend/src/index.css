@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ 
+@layer base {
+  :root {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+ 
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+ 
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+ 
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+ 
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+ 
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+ 
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+ 
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+ 
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 48%;
+ 
+    --radius: 0.5rem;
+  }
+ 
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+ 
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+ 
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+ 
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+ 
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+ 
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+ 
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[#0f172a] text-[#f8fafc] font-sans antialiased;
+  }
+}
+
+/* Glassmorphism utilities */
+.glass {
+  @apply bg-opacity-30 backdrop-blur-md bg-slate-900 border border-slate-700/50 shadow-xl;
+}
+
+.glass-card {
+  @apply bg-[#1e293b] border border-slate-700/50 shadow-xl rounded-xl;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Light Theme Overrides */
+html.light body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+html.light .bg-\[\#0f172a\] {
+  background-color: #f8fafc !important;
+}
+html.light .glass-card, html.light .glass {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+html.light .bg-slate-900, html.light .bg-slate-800 {
+  background-color: #ffffff !important;
+}
+html.light .bg-slate-800\/50, html.light .bg-slate-800\/40, html.light .bg-slate-800\/80 {
+  background-color: #f1f5f9 !important;
+}
+html.light .text-slate-100, html.light .text-slate-200, html.light .text-slate-300, html.light .text-white {
+  color: #0f172a !important;
+}
+html.light .text-slate-400, html.light .text-slate-500 {
+  color: #475569 !important;
+}
+html.light .border-slate-800, html.light .border-slate-700, html.light .border-slate-700\/50 {
+  border-color: #e2e8f0 !important;
+}
+html.light .shadow-md, html.light .shadow-lg, html.light .shadow-sm, html.light .shadow-xl {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+/* Exclude specific colored buttons from text override */
+html.light .bg-blue-600 .text-white, html.light .bg-teal-600 .text-white {
+  color: #ffffff !important;
+}
+
+/* Print CSS */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print\:p-0 {
+    padding: 0 !important;
+  }
+  .print\:pt-0 {
+    padding-top: 0 !important;
+  }
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .glass-card, .glass {
+    border: none !important;
+    background: transparent !important;
+  }
+}
