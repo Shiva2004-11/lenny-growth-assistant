@@ -151,11 +151,8 @@ LLM_PROVIDER=openai # openai, anthropic, or ollama
 
 ## Screenshots
 
-*(Placeholder for Screenshots)*
-- Login Screen
-- Main Chat Interface
-- Artifact Viewer (HTML Preview)
-- Sidebar Session Management
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/d8315ccc-a42c-432c-8f8b-ec9f11ef3d14" />
+
 
 ## Future Improvements
 
