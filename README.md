@@ -151,6 +151,7 @@ LLM_PROVIDER=openai # openai, anthropic, or ollama
 
 ## Screenshots
 
+<img width="1370" height="585" alt="Login Page" src="https://github.com/user-attachments/assets/1732caa6-683c-4257-ba5c-d4463a30afbe" />
 <img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/d8315ccc-a42c-432c-8f8b-ec9f11ef3d14" />
 <img width="1917" height="963" alt="image-1" src="https://github.com/user-attachments/assets/253f3726-f3a9-4667-a4d5-154361f3ac16" />
 <img width="1917" height="971" alt="image-2" src="https://github.com/user-attachments/assets/e120716c-2637-42ac-b90e-9f4e889a7d48" />
